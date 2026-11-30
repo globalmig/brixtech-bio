@@ -41,7 +41,7 @@ export default function HeroBanner({
           {title}
         </h2>
         {description ? (
-          <p className="text-body mx-auto max-w-180 text-white">
+          <p className="text-body mx-auto max-w-180 whitespace-pre-line text-white">
             {description}
           </p>
         ) : null}
