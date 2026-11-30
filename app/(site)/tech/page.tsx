@@ -51,10 +51,9 @@ export default function TechPage() {
               id="hero-spirulina"
               eyebrow="SPIRULINA"
               title={'스피루리나란?'}
-              description="지구상에서 가장 오래된 생명체 중 하나로, 65% 이상의 풍부한 식물성 단백질과 필수 5대
-              영양소를 포함한\n 50여 종의 영양소를 함유하고 있습니다. 청록색 다세포 조류로 맨눈으로는
-              보이지 않으며, 알칼리성 염호에서 자생합니다. 1927년 독일 과학자에 의해 처음
-              명명되었습니다."
+              description={
+                '지구상에서 가장 오래된 생명체 중 하나로, 65% 이상의 풍부한 식물성 단백질과 필수 5대 영양소를 포함한\n 50여 종의 영양소를 함유하고 있습니다. 청록색 다세포 조류로 맨눈으로는 보이지 않으며, 알칼리성 염호에서 자생합니다. 1927년 독일 과학자에 의해 처음 명명되었습니다.'
+              }
               imageAlt="스피루리나 이미지"
               imageSrc='/images/tech/tech-spirulina-banner2.webp'
             />
